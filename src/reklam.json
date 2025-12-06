@@ -1,0 +1,92 @@
+{
+  "image_metadata": {
+    "type": "Promotional Digital Graphic",
+    "orientation": "Portrait",
+    "dominant_colors": [
+      {
+        "name": "Chiquita Yellow",
+        "hex_estimate": "#FFE100",
+        "coverage": "70%"
+      },
+      {
+        "name": "Chiquita Blue",
+        "hex_estimate": "#005EB8",
+        "coverage": "15%"
+      },
+      {
+        "name": "White",
+        "hex_estimate": "#FFFFFF",
+        "coverage": "10%"
+      }
+    ]
+  },
+  "content_layout": {
+    "header": {
+      "position": "Top 15%",
+      "element": "Text Headline",
+      "style": "Curved text, bold sans-serif, outlined"
+    },
+    "center_stage": {
+      "position": "Middle 50%",
+      "element": "Product Image (Sweater)",
+      "background_effect": "Circular yellow mask over a blurred festive photo background"
+    },
+    "footer": {
+      "position": "Bottom 35%",
+      "element": "Call to Action (CTA) text and instructions",
+      "background": "Solid Yellow"
+    }
+  },
+  "text_content": {
+    "headline": {
+      "text": "yellow holidays sind zurück!",
+      "language": "German",
+      "translation": "yellow holidays are back!",
+      "color": "Yellow with Blue outline (top word), Yellow with Blue outline (bottom words)"
+    },
+    "body_copy": {
+      "text": "Hier ist deine Chance, den stylischen und kuscheligen Chiquita Pullover zu gewinnen!",
+      "language": "German",
+      "translation": "Here is your chance to win the stylish and cozy Chiquita sweater!",
+      "color": "Blue"
+    },
+    "instructions_list": {
+      "step_1": "1. Folge @chiquitabanadeutschland",
+      "step_2": "2. Besuche die unter dem Beitrag angegebene Webseite",
+      "step_3": "3. Folge den nächsten Schritten",
+      "color": "Blue"
+    },
+    "disclaimer": {
+      "text": "*Der tatsächliche Preis kann in Farbe, Muster oder Details leicht abweichen. © 2025 Chiquita Brands LLC All Rights Reserved.",
+      "position": "Very bottom",
+      "size": "Small print",
+      "color": "Dark Blue/Black"
+    }
+  },
+  "visual_objects": {
+    "sweater": {
+      "type": "Knitted Holiday Sweater (Ugly Christmas Sweater style)",
+      "colors": "Yellow base, Blue trim (collar, cuffs, hem), White patterns",
+      "branding": "Large Chiquita logo badge in the center chest",
+      "patterns": [
+        "Bananas arranged in tree shapes",
+        "Snowflakes",
+        "Geometric zigzag lines",
+        "Candy canes",
+        "Banana silhouettes along the hem"
+      ]
+    },
+    "background": {
+      "type": "Bokeh photography",
+      "elements": "Christmas tree lights, blurred ornaments",
+      "visibility": "Visible only in the upper semicircle behind the sweater"
+    }
+  },
+  "campaign_details": {
+    "brand": "Chiquita",
+    "year": "2025",
+    "region": "Germany (implied by language and handle)",
+    "social_handle": "@chiquitabanadeutschland",
+    "prize": "Chiquita Pullover (Sweater)"
+  }
+}

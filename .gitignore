@@ -1,0 +1,20 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Docker build artifacts
+dist/
+target/
+
+# Ignore environment files (if any)
+.env
+.env.local
+
+# Ignore IDE settings
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Ignore vendor dependencies (if using composer later)
+vendor/
+
